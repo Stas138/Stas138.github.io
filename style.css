@@ -7,7 +7,7 @@ body {
 
 h1 {
     color: rgb(0, 0, 0);
-    font-size: 60px;
+    font-size: 700;
     font-weight: bold;
     text-align: center;
     padding-top: 20px;
@@ -35,7 +35,7 @@ button {
     padding: 10px 20px;
     padding-top: 10px;
     padding-bottom: 10px;
-    font-size: 18px;
+    font-size: 600;
     border-radius: 5px;
     background-color: rgb(73, 47, 28);
     color: rgb(203,202,198);
