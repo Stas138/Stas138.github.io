@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Featured Projects</title>
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<button onclick="window.location.href='../featured.html'">Return to Featured Projects</button>
+    <h1>
+        3D Engine
+    </h1>
+    <h3>
+        Language: Python<br>
+        Libraries: Pygame, math<br>
+        Graphics API: OpenGL (planned)<br>
+        Interface: Rendering only; no built-in GUI<br>
+        Features: Vector and matrix operations, camera transformations, 3D figures, polygon rendering<br>
+        GitHub: <a href="https://github.com/Stas138/3D-Engine.git">View on GitHub</a><br><br>
+        Current status: First version completed; redevelopment planned.
+    </h3>
+    <h2>
+        About the Project
+    </h2>
+    <p>
+        I started this project because I wanted to understand how 3D graphics work and how to create my own 3D engine without relying on existing game engines.
+        <br><br>
+        I wanted to implement the mathematical operations behind 3D rendering myself, including vectors, matrices, coordinate transformations and projection.
+    </p>
+    <h2>
+        Development Process
+    </h2>
+    <p>
+        I started by creating a system that could display individual vertices of 3D objects on the screen.
+    </p>
+    <img src="../assets/3d/dots.jpg" alt="3D object represented by individual vertices">
+    <p>
+        After that, I implemented connections between vertices, allowing me to display the edges of 3D objects.
+    </p>
+    <img src="../assets/3d/lines.jpg" alt="3D object with vertices connected by lines">
+    <p>
+        Later, I managed to implement polygon rendering, so the engine could display filled 3D shapes instead of just points and lines.
+    </p>
+    <img src="../assets/3d/cube.png" alt="3D object rendered with filled polygons">
+    <p>
+        I also added camera controls, allowing the user to move around and explore the rendered objects.
+    </p>
+    <img src="../assets/3d/demonstration.gif" alt="Demonstration of the 3D engine with camera controls">
+    <h2>
+        How It Works
+    </h2>
+    <p>
+        The engine uses vectors and matrices to represent and transform objects in 3D space.
+        <br><br>
+        Each object consists of vertices with their own coordinates and polygons defined using those vertices.
+        <br><br>
+        I implemented matrix operations for transformations and camera calculations.
+        These operations allow the engine to transform 3D coordinates and project them onto the 2D screen.
+        <br><br>
+        The engine also supports polygon clipping.
+        Polygons that extend beyond the screen boundaries are clipped, and objects beyond the camera's viewing distance are not rendered.
+    </p>
+    <h2>
+        Limitations
+    </h2>
+    <p>
+        This is only the first version of the engine, and it still has performance issues.
+        <br><br>
+        When the camera gets too close to an object, the FPS drops significantly.
+        This was one of the main reasons I decided to reconsider the rendering approach.
+        <br><br>
+        Although the engine already supports filled polygons and camera controls, I still have a lot of things I want to improve.
+    </p>
+    <h2>
+        Future Plans
+    </h2>
+    <p>
+        I plan to rewrite the engine from scratch and use GPU acceleration instead of relying entirely on the CPU for rendering.
+        <br><br>
+        I have already started working on the second version.
+        I began by implementing the mathematical components in a separate folder, with the intention of turning them into a reusable library.
+        <br><br>
+        I want to improve performance, expand the rendering capabilities and eventually use this engine as a foundation for more advanced 3D projects.
+    </p>
+</body>
+</html>

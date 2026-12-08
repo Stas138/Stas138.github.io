@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Featured Projects</title>
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<button onclick="window.location.href='../featured.html'">Return to Featured Projects</button>
+    <h1>
+        Neural Network
+    </h1>
+    <h3>
+        Language: Python<br>
+        Library: None (built using Python's standard library)<br>
+        Interface: No interfaces<br>
+        Features: Fully connected neural network, backpropagation, one activation function<br>
+        Github: <a href="https://github.com/Stas138/MyFirstNeuralNetwork">View on GitHub</a><br>
+        Current status: First version released; further development in progress.
+    </h3>
+    <p>
+        I started this project because I wanted to learn how neural networks work and how to create them by myself.
+        I didn't want to just use an existing library or copy someone else's implementation.
+        I wanted to understand the algorithms behind neural networks and implement them on my own.
+    </p>
+    <h2>
+        First Release
+    </h2>
+    <p>
+        I published the first version of this project on GitHub and uploaded it to PyPI as a Python library.
+        This version contains the basic fully connected neural network implementation, including forward propagation, backpropagation and several activation functions.
+        <br><br>
+        I decided to publish it so that other people could access and experiment with my implementation.
+    </p>
+    <h2>
+        The Original Idea
+    </h2>
+    <p>
+        At first, I had a more specific idea.
+        I wanted to create a neural network that could imitate unusual spelling patterns and mistakes in written text.
+        I was interested in whether a model could learn such patterns and reproduce them.
+        <br><br>
+        However, I soon realized that I needed to understand the fundamentals of neural networks before trying to build something like that.
+        So I decided to focus on learning and implementing the basic mechanisms first.
+    </p>
+    <h2>
+        Starting From Scratch
+    </h2>
+    <p>
+        At one point, I tried developing this project with external help.
+        However, the code became difficult for me to understand.
+        It started mixing different approaches, programming languages and libraries, and I couldn't properly explain how all the parts worked together.
+        <br><br>
+        I didn't like that.
+        I wanted to understand my own code, not just have something that worked.
+        <br><br>
+        So I decided to start again from scratch.
+        This time, I wanted to implement everything step by step and understand the purpose of every component.
+    </p>
+    <h2>
+        How It Works
+    </h2>
+    <p>
+        I implemented the basic structure of a fully connected neural network in Python.
+        <br><br>
+        The network consists of layers, and each layer contains neurons.
+        Every neuron has its own weights and bias.
+        During the forward pass, a neuron multiplies its inputs by their corresponding weights, adds them together, adds the bias and passes the result through an activation function.
+        <br><br>
+        Currently, my implementation supports several activation functions:
+        <br><br>
+        ReLU,
+        tanh,
+        sine
+        <br><br>
+        I also implemented the backpropagation algorithm.
+        It calculates how much each neuron's output contributed to the final error and propagates that error backwards through the network.
+        <br><br>
+        After calculating the errors, the network calculates changes for its weights and biases and applies them using a learning rate.
+        This allows the network to gradually adjust its parameters and learn from training examples.
+        <br><br>
+        I also implemented Mean Squared Error (MSE) to measure the difference between the network's output and the expected result.
+    </p>
+    <h2>
+        Additional Experiments
+    </h2>
+    <p>
+        I started working on several additional components:
+    </p>
+    <h4>
+        Embedding: a component intended to convert tokens into numerical vectors.<br>
+        Reinforcement Learning: a separate network class that I started experimenting with for this direction.<br>
+        Transformer: an early experiment with the architecture used in modern language models.
+    </h4>
+    <p>
+        These parts are not fully implemented yet. They are ideas and experiments that I want to explore as I learn more about neural networks.
+    </p>
+    <h2>
+        What I Learned
+    </h2>
+    <p>
+        This project helped me understand how neural networks work internally.
+        I learned about weights, biases, activation functions, forward propagation, backpropagation and gradient-based learning.
+        <br><br>
+        Most importantly, I learned that I don't want to simply use artificial intelligence tools without understanding them.
+        I want to know how they work, how their algorithms are implemented and how I can create my own systems.
+        <br><br>
+        This project is still a learning experiment, and I plan to continue improving it as I gain more knowledge.
+    </p>
+</body>
+</html>

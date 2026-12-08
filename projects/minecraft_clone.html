@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Minecraft 2D Clone</title>
+	<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+	<button onclick="window.location.href='../featured.html'">Return to Featured Projects</button>
+    <p>
+        I'm a big minecraft fan.
+        I made a lot of minecraft clones.
+        Most of them are 2D. There were different versions.
+        Some of them didn't have a player model.
+        Some of them had textures from the original game.
+        But the last one is the best.
+        It has a polished menu, different languages and you can add servers so game will remember them.
+    </p>
+    <h3>
+        Language: Python<br>
+        Library: Pygame, socket<br>
+        Interface: 800x600<br>
+        Features: Block placement and destruction, Player eyes indicate the direction of movement, Procedural world generation, Multiple languages.<br>
+        Client: network thread (receives server data) and rendering loop (unlimited FPS).<br>
+        Server: world simulation thread and command input thread.<br>
+        Current status: In development.
+    </h3>
+    <img src="../assets/minecraft_clone/menu.png" alt="Main menu of Minecraft 2D Clone">
+    <img src="../assets/minecraft_clone/servers.png" alt="Servers screen of Minecraft 2D Clone">
+    <p>
+        This game only supports multiplayer.
+        Textures were made by my friend.
+        This game is not finished yet.
+        I will add more features in the future.
+    </p>
+    <img src="../assets/minecraft_clone/gameplay1.png" alt="Main game screen of Minecraft 2D Clone">
+    <p>
+        But now you can choose blocks, build and break them.
+        There's also a simple lighting system, but it looks not so pretty.
+    </p>
+    <img src="../assets/minecraft_clone/gameplay2.png" alt="Main game screen of Minecraft 2D Clone">
+    <p>
+        There's also a simple world generation system based on 2 sinusoids.
+    </p>
+    <p>
+        The game is running in two threads.
+        One is connected to the server and has fixed 20 fps.
+        The other one is drawing blocks and players and has no fps limit.
+        The main thread handles rendering, while a separate thread receives data from the server.
+    </p>
+    <p>
+        The server has no graphical interface and runs in the console.
+        It also works in two threads.
+        One is for world simulation and the other one is for waiting for commands from the operator.
+        I'm thinking about adding one more thread for sending data to the clients.
+    </p>
+</body>
+</html>
